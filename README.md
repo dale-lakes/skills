@@ -28,7 +28,7 @@ Or install manually by copying a folder from [`skills/`](./skills) into your pro
 
 | Skill | Description |
 | --- | --- |
-| [`neon-sol-swarm`](./skills/neon-sol-swarm/SKILL.md) | Plan and review changes with Gemini 4 Neon (High) while dispatching parallel implementation to Codex GPT-6.2 Sol Ultrafast workers via T3 Code orchestration (`create_threads`, `t3_thread_wait`, `t3_thread_read`, `t3_thread_organize`). |
+| [`neon-sol-swarm`](./skills/neon-sol-swarm/SKILL.md) | Plan and review changes with Gemini 4 Neon (High) while delegating parallel implementation to Codex GPT-6.2 Sol Ultrafast workers via T3 Code `delegate_task`. |
 
 ## License
 
