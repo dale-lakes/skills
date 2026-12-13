@@ -14,6 +14,7 @@ Install a single skill:
 
 ```bash
 npx skills add dale-lakes/skills --skill neon-sol-swarm
+npx skills add dale-lakes/skills --skill neon-astra-swarm
 ```
 
 Install globally (available across all projects):
@@ -29,6 +30,7 @@ Or install manually by copying a folder from [`skills/`](./skills) into your pro
 | Skill | Description |
 | --- | --- |
 | [`neon-sol-swarm`](./skills/neon-sol-swarm/SKILL.md) | Plan and review changes with Gemini 4 Neon (High) while delegating parallel implementation to Codex GPT-6.2 Sol Ultrafast workers via T3 Code `delegate_task`. |
+| [`neon-astra-swarm`](./skills/neon-astra-swarm/SKILL.md) | Plan and review changes with Gemini 4 Neon (High) while delegating parallel implementation to Codex GPT-6.3 Astra Fast workers via T3 Code `delegate_task`. |
 
 ## License
 
